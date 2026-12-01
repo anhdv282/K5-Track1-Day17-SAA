@@ -1,7 +1,7 @@
 # Transcript phỏng vấn
 
 **Người phỏng vấn:** Nguyễn Văn Ngọc Sơn (2A202603600)
-**Người được phỏng vấn:** _(chưa điền)_
+**Người được phỏng vấn:** Nguyễn Xuân Khánh Linh (2A202603801)
 **Chủ đề:** Chuyển lại tiền ăn cho bạn đã trả hộ qua ví điện tử / app ngân hàng (trong 7 ngày qua)
 **Đồng ý ghi âm:** Có
 
