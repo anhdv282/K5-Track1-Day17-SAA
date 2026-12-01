@@ -254,16 +254,126 @@ Chúng tôi cần nói chuyện với người đã ............................
 
 # Chặng 3 - Practice Reflection
 
-## *Interview Record*
+## 1. Ghi chép phỏng vấn (Interview Raw Notes)
 
-### Interview Record
+*Mỗi thành viên ghi lại ngay sau khi phỏng vấn xong (15–20 phút/người). Nhớ lưu thông tin liên lạc của người phù hợp để mời test prototype ở ngày 19.*
 
-**Người tham gia:** 
-**Đúng tiêu chí tuyển:** 
+### Phỏng vấn #1
+- **Người phỏng vấn (thành viên nhóm):** 
+- **Người được phỏng vấn (tên + liên hệ):** 
+- **Điều kiện sàng lọc (đã chuyển tiền cho bạn bè/người thân trong 7 ngày qua):** `[ ] Đạt` / `[ ] Không đạt`
+- **Bối cảnh lần chuyển tiền gần nhất (ai, bao nhiêu, dịp gì, dùng app nào):**  
+  > 
+- **Trình tự thao tác thực tế họ đã làm (từng bước):**  
+  > 
+- **Điểm khựng / khó khăn / bất tiện thực tế (nếu có):**  
+  > 
+- **Workaround (cách họ xoay xở hiện tại):**  
+  > 
+- **Hậu quả thực tế (chậm, nhầm, phải nhắn lại, quên...):**  
+  > 
+- **Trích dẫn nguyên văn đáng chú ý (Verbatim quotes):**  
+  > *"..."*
 
-| Điều cần giữ lại | Ghi chép |
-|---|---|
-|  | |
+---
+
+### Phỏng vấn #2
+- **Người phỏng vấn (thành viên nhóm):** 
+- **Người được phỏng vấn (tên + liên hệ):** 
+- **Điều kiện sàng lọc (đã chuyển tiền cho bạn bè/người thân trong 7 ngày qua):** `[ ] Đạt` / `[ ] Không đạt`
+- **Bối cảnh lần chuyển tiền gần nhất:**  
+  > 
+- **Trình tự thao tác thực tế họ đã làm:**  
+  > 
+- **Điểm khựng / khó khăn / bất tiện thực tế:**  
+  > 
+- **Workaround:**  
+  > 
+- **Hậu quả thực tế:**  
+  > 
+- **Trích dẫn nguyên văn đáng chú ý:**  
+  > *"..."*
+
+---
+
+### Phỏng vấn #3
+- **Người phỏng vấn (thành viên nhóm):** 
+- **Người được phỏng vấn (tên + liên hệ):** 
+- **Điều kiện sàng lọc (đã chuyển tiền cho bạn bè/người thân trong 7 ngày qua):** `[ ] Đạt` / `[ ] Không đạt`
+- **Bối cảnh lần chuyển tiền gần nhất:**  
+  > 
+- **Trình tự thao tác thực tế họ đã làm:**  
+  > 
+- **Điểm khựng / khó khăn / bất tiện thực tế:**  
+  > 
+- **Workaround:**  
+  > 
+- **Hậu quả thực tế:**  
+  > 
+- **Trích dẫn nguyên văn đáng chú ý:**  
+  > *"..."*
+---
+
+## 2. Tổng hợp & Phân tích bằng chứng (Evidence Synthesis)
+
+### Bảng ma trận đối chiếu qua các cuộc phỏng vấn
+
+| Tiêu chí | PV #1 | PV #2 | PV #3 | PV #4 | PV #5 | Mẫu hình chung (Pattern) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Situation & tần suất** | | | | | | |
+| **Nỗi đau chính gặp phải** | | | | | | |
+| **Workaround đang dùng** | | | | | | |
+| **Hậu quả thực tế** | | | | | | |
+| **Thái độ với tốc độ vs. độ chính xác** | | | | | | |
+
+### Đối chiếu lại dengan Big 3 ở Chặng 2
+
+| Big 3 (Điều cần học) | Bằng chứng ủng hộ (Supporting Evidence) | Bằng chứng phản bác / bất ngờ (Contradicting Evidence) | Kết luận cho từng câu hỏi |
+| :--- | :--- | :--- | :--- |
+| **1.** | | | |
+| **2.** | | | |
+| **3.** *(Câu hỏi “đáng sợ”)* | | | |
+
+### Đối chiếu với Evidence Map từ Chặng 1
+
+| Tiêu chí kiểm chứng | Trạng thái sau phỏng vấn | Giải thích ngắn gọn dựa trên bằng chứng |
+| :--- | :--- | :--- |
+| **Situation có thật** | `[ ] Xác nhận` / `[ ] Yếu` / `[ ] Bác bỏ` | |
+| **Pain có ý nghĩa** | `[ ] Xác nhận` / `[ ] Yếu` / `[ ] Bác bỏ` | |
+| **Workaround tồn tại** | `[ ] Xác nhận` / `[ ] Yếu` / `[ ] Bác bỏ` | |
+| **Consequence tồn tại** | `[ ] Xác nhận` / `[ ] Yếu` / `[ ] Bác bỏ` | |
+| **Pattern có lặp** | `[ ] Xác nhận` / `[ ] Yếu` / `[ ] Bác bỏ` | |
+
+---
+
+## 3. Quyết định (Decision)
+
+### So sánh hai cách giải thích cạnh tranh từ Chặng 1
+- **Pain Hypothesis A (vướng ở thao tác/tốc độ):** `[ ] Được ủng hộ` / `[ ] Bị bác bỏ` / `[ ] Cần điều chỉnh`
+- **Pain Hypothesis B (vướng ở trí nhớ thông tin / ngại rủi ro sai sót):** `[ ] Được ủng hộ` / `[ ] Bị bác bỏ` / `[ ] Cần điều chỉnh`
+- **Insight mới phát hiện ngoài dự đoán ban đầu (nếu có):**  
+  > 
+
+### Quyết định hướng đi tiếp theo
+Chọn một trong ba hướng:
+- `[ ]` **Validate (Giữ nguyên giả thuyết):** Bằng chứng đủ mạnh và lặp lại; tiếp tục đi thiết kế giải pháp cho đúng pain này.
+- `[ ]` **Pivot / Refine (Điều chỉnh giả thuyết):** Situation có thật nhưng pain thực sự nằm ở điểm khác (ghi rõ bên dưới).
+- `[ ]` **Drop / Re-scope (Bác bỏ):** User không thấy pain đủ lớn hoặc đã hài lòng với cách làm hiện tại.
+
+### Problem Statement đã cập nhật (sau phỏng vấn)
+> Khi **[situation đã kiểm chứng]**, **[actor]** gặp khó khăn trong việc **[job thực tế]** vì **[barrier có bằng chứng]**, dẫn đến **[consequence quan sát được]**.
+
+### Gợi ý cho bước tạo giải pháp / Prototype (Ngày 19)
+- **Điều giải pháp bắt buộc phải đảm bảo (từ pain & lo ngại của user):**  
+  > 
+- **Điều giải pháp cần tránh (nếu làm sẽ khiến user không tin/không dùng):**  
+  > 
+- **Danh sách người phỏng vấn đồng ý quay lại test prototype ngày 19:**  
+  1. 
+  2. 
+  3. 
+
+---
 
 
 # AI Support Log cá nhân
