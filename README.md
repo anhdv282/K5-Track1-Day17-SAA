@@ -176,7 +176,7 @@ Chúng tôi cần nói chuyện với người đã **chuyển tiền cho bạn 
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Nguyễn Văn Ngọc Sơn | Nguyễn Xuân Khánh Linh | | | `[ ] Chưa` / `[x] Xong` |
 | 2 | Đặng Việt Anh | Hiếu | | | `[ ] Chưa` / `[x] Xong` |
-| 3 | Vũ Đức Anh | | | | `[ ] Chưa` / `[ ] Xong` |
+| 3 | Vũ Đức Anh | Đoàn | | | `[ ] Chưa` / `[x] Xong` |
 | 4 | | | | | `[ ] Chưa` / `[ ] Xong` |
 | 5 | | | | | `[ ] Chưa` / `[ ] Xong` |
 
