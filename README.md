@@ -1,6 +1,4 @@
 # Day 17 - Track 1 - Product Discovery: Finding and Validating Pain Points
-# Case đã chọn
-
 
 # Chặng 1 — Problem Hypothesis Brief
 
