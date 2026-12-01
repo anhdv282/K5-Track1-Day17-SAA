@@ -165,30 +165,89 @@
 
 # Chặng 2 — Conversation Guide
 
-## *1. Chốt Big 3*
+## 1. Chốt Big 3 (10 phút)
+
+*Quay lại Evidence Map ở Chặng 1 và chọn đúng ba điều quan trọng nhất cần học. Ít nhất một điều phải là câu hỏi “đáng sợ”: câu trả lời có thể làm nhóm thay đổi hướng.*
+
+> **Câu hỏi dẫn dắt:**
+> - Giả định lớn nhất trong Problem Hypothesis là gì?
+> - Điều gì phải đúng thì pain này mới đáng giải?
+> - Câu trả lời nào có thể khiến nhóm thay đổi nhận định?
+> - Hành vi quá khứ nào sẽ làm nhóm tin hơn?
+> - Dấu hiệu nào cho thấy đây chỉ là một bất tiện nhỏ?
+> - Ai đã trải qua situation đủ gần đây để nhớ chi tiết?
 
 | Điều cần học | Evidence cần tìm | Điều gì khiến nhóm xem lại giả thuyết? |
-|---|---|---|
-|  |  |  |
+| :--- | :--- | :--- |
+| **1.** | | |
+| **2.** | | |
+| **3.** *(Câu hỏi “đáng sợ”)* | | |
 
-## *2. Conversation Guide*
+---
+
+## 2. Viết Conversation Guide (15 phút)
 
 ### Tiêu chí tuyển người
-
+Chúng tôi cần nói chuyện với người đã .................................................................................... trong vòng ........ ngày gần đây.
 
 ### Recruitment check
+*Một câu xác nhận interviewee thực sự từng trải qua situation. Câu này dùng để tuyển đúng người, không được tính là evidence chính.*
+> **Câu hỏi sàng lọc:** 
 
 ### Lời mở đầu
-
+*Nói mục đích học hỏi, không nhắc solution và không nói “bọn mình muốn xin feedback về tính năng”.*
+> **Script mở đầu:** 
 
 ### Story opener
-
+> “Kể mình nghe về lần gần nhất ....................................................................................?”
 
 ### Big 3 Questions
 
 | Điều cần học | Câu hỏi sẽ dùng |
-|---|---|
-|  |  |
+| :--- | :--- |
+| **1.** | |
+| **2.** | |
+| **3.** | |
+
+### Probe bank — chỉ dùng khi cần đào sâu câu chuyện
+- “Lúc đó chuyện gì xảy ra tiếp theo?”
+- “Bạn đã làm gì?”
+- “Vì sao bạn chọn cách đó?”
+- “Phần nào khó nhất?”
+- “Bạn đã thử cách nào khác chưa?”
+- “Việc đó kéo theo hậu quả gì?”
+- “Lần gần nhất trước đó là khi nào?”
+
+### Ba phản xạ khi data bắt đầu lệch
+
+| User đưa ra | Phản xạ | Cách quay lại evidence |
+| :--- | :--- | :--- |
+| **Lời khen** | *Deflect* | Cảm ơn ngắn rồi quay lại việc họ đang làm hiện tại |
+| **Câu chung chung hoặc lời hứa tương lai** | *Anchor* | “Lần gần nhất chuyện đó xảy ra là khi nào?” |
+| **Ý tưởng hoặc feature request** | *Dig* | “Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao?” |
+
+---
+
+## 3. Tự rà soát và phân công (5 phút)
+
+### Checklist tự rà soát
+- [ ] Có câu nào làm lộ solution không?
+- [ ] Có câu nào hỏi ý kiến hoặc dự đoán tương lai không?
+- [ ] Story opener đã neo vào “lần gần nhất” chưa?
+- [ ] Ba câu hỏi chính có nối với ba điều cần học không?
+- [ ] Có ít nhất một câu hỏi có thể làm giả thuyết yếu đi không?
+- [ ] Interviewee đã đáp ứng tiêu chí tuyển chưa?
+- [ ] Mỗi thành viên đã biết mình sẽ phỏng vấn ai chưa?
+
+### Bảng phân công phỏng vấn
+
+| STT | Thành viên phụ trách | Tên người được phỏng vấn (ngoài nhóm) | Thông tin liên lạc (lưu để test ngày 19) | Thời gian dự kiến | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | | | | | `[ ] Chưa` / `[ ] Xong` |
+| 2 | | | | | `[ ] Chưa` / `[ ] Xong` |
+| 3 | | | | | `[ ] Chưa` / `[ ] Xong` |
+| 4 | | | | | `[ ] Chưa` / `[ ] Xong` |
+| 5 | | | | | `[ ] Chưa` / `[ ] Xong` |
 
 ### Probe bank
 
