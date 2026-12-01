@@ -226,21 +226,22 @@ Chúng tôi cần nói chuyện với người đã **chuyển tiền cho bạn 
 ---
 
 ### Phỏng vấn #3
-- **Người phỏng vấn (thành viên nhóm):** 
-- **Người được phỏng vấn (tên + liên hệ):** 
-- **Điều kiện sàng lọc (đã chuyển tiền cho bạn bè/người thân trong 7 ngày qua):** `[ ] Đạt` / `[ ] Không đạt`
+- **Người phỏng vấn (thành viên nhóm):** Vũ Đức Anh (2A202603714)
+- **Người được phỏng vấn (tên + liên hệ):** P03 — Đoàn (liên hệ: chưa ghi)
+- **Điều kiện sàng lọc (đã chuyển tiền cho bạn bè/người thân trong 7 ngày qua):** `[x] Đạt` / `[ ] Không đạt`
 - **Bối cảnh lần chuyển tiền gần nhất:**  
-  > 
+  > Trưa thứ Sáu tuần trước, đi ăn bún chả cùng 3 người bạn (4 người). Một bạn trả hết cho nhanh, mỗi người chuyển lại 65.000đ. Chuyển bằng app ngân hàng, vào buổi chiều.
 - **Trình tự thao tác thực tế họ đã làm:**  
-  > 
+  > Chờ khoảng 2 tiếng thì bạn gửi ảnh hóa đơn vào nhóm Zalo và nhắn “mỗi người 65.000” → chờ thêm khoảng 15 phút để bạn gửi số tài khoản (trong lúc đó làm việc khác) → mở app ngân hàng, tìm bạn trong danh sách người nhận nhưng không có → sang Zalo lấy số tài khoản → nhập số tài khoản, số tiền, nội dung “chuyen tien bun cha” → xem lại tên người nhận và đối chiếu số tiền với tin nhắn trong nhóm → chuyển.
 - **Điểm khựng / khó khăn / bất tiện thực tế:**  
-  > 
+  > Chờ hóa đơn (~2 tiếng) và chờ số tài khoản (~15 phút). Người nhận chưa được lưu nên phải chuyển qua Zalo lấy số tài khoản rồi nhập tay. Không nói là thấy bực hay khó chịu.
 - **Workaround:**  
-  > 
+  > Lấy số tài khoản từ tin nhắn Zalo; đối chiếu tên người nhận và số tiền với tin nhắn trong nhóm trước khi chuyển.
 - **Hậu quả thực tế:**  
-  > 
+  > Chuyển lại sau vài tiếng (cùng buổi chiều). Không kể lần nào chuyển nhầm hay thừa thiếu.
 - **Trích dẫn nguyên văn đáng chú ý:**  
-  > *"..."*
+  > *"Tầm 2 tiếng sau thì bạn ấy gửi hóa đơn vào nhóm Zalo."* · *"Mình tìm bạn ấy trong danh sách người nhận không thấy nên mình nhấn xem số tài khoản."* · *"Mình xem lại tên người nhận có đúng không, rồi sau đó mới so số tiền lại [với tin nhắn] trong nhóm."* · *"Gửi luôn mã QR [có] số tiền, mình quét, sau đó mình chuyển ngay tại quán và mình không có phải chờ hay là hỏi gì thêm."* (lần trà sữa trước đó 2 ngày)
+
 ---
 
 ## 2. Tổng hợp & Phân tích bằng chứng (Evidence Synthesis)
@@ -249,56 +250,58 @@ Chúng tôi cần nói chuyện với người đã **chuyển tiền cho bạn 
 
 | Tiêu chí | PV #1 | PV #2 | PV #3 | PV #4 | PV #5 | Mẫu hình chung (Pattern) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Situation & tần suất** | Đi ăn, karaoke 5 người; tần suất chưa rõ | Đi ăn, có người trả hộ, 2–3 ngày trước; tần suất chưa rõ | | | | Cả 2 có lần trả hộ gần đây; chưa rõ tần suất |
-| **Nỗi đau chính gặp phải** | Chờ bill để biết số tiền | Không nêu; chỉ chờ báo tiền và QR | | | | Không ai vướng ở thao tác chuyển; việc chờ nằm ở phía người trả hộ |
-| **Workaround đang dùng** | Giục gửi bill; người khác tính hộ; QR | Xin QR; đưa màn hình cho bạn xem | | | | Cả 2 chuyển bằng QR do người trả hộ gửi |
-| **Hậu quả thực tế** | Trả chậm 2–3 hôm | Không nhớ lần nào nhầm | | | | Chỉ có trả chậm (P01); chưa có sai sót |
-| **Thái độ với tốc độ vs. độ chính xác** | Chưa hỏi | Không kiểm tra lại, tin người quen, khoản nhỏ | | | | Chưa đủ dữ liệu (1 PV) |
+| **Situation & tần suất** | Đi ăn, karaoke 5 người; tần suất chưa rõ | Đi ăn, có người trả hộ, 2–3 ngày trước; tần suất chưa rõ | Ăn bún chả 4 người (thứ Sáu tuần trước) và trà sữa 2 ngày trước đó | | | Cả 3 có lần trả hộ gần đây; P03 có 2 lần trong một tuần |
+| **Nỗi đau chính gặp phải** | Chờ bill để biết số tiền | Không nêu; chỉ chờ báo tiền và QR | Chờ hóa đơn ~2 tiếng, chờ số tài khoản ~15 phút; phải nhập tay vì không có QR | | | 3/3 chờ người trả hộ báo số tiền / gửi thông tin chuyển; chỉ P03 có thêm bước thủ công, và chỉ khi không có QR |
+| **Workaround đang dùng** | Giục gửi bill; người khác tính hộ; QR | Xin QR; đưa màn hình cho bạn xem | Lấy số tài khoản từ Zalo, nhập tay; lần trước quét QR có sẵn số tiền | | | QR do người trả hộ gửi là cách chính (3/3 từng dùng); khi thiếu QR thì nhập tay |
+| **Hậu quả thực tế** | Trả chậm 2–3 hôm | Không nhớ lần nào nhầm | Trả sau vài tiếng; không có sai sót | | | Chỉ có trả chậm, độ dài tùy người trả hộ; 0/3 kể sai sót |
+| **Thái độ với tốc độ vs. độ chính xác** | Chưa hỏi | Không kiểm tra lại, tin người quen, khoản nhỏ | Kiểm tra tên người nhận và đối chiếu số tiền khi nhập tay | | | Trái chiều: có người không kiểm tra (P02), có người kiểm tra khi nhập tay (P03) |
 
-### Đối chiếu lại dengan Big 3 ở Chặng 2
+### Đối chiếu lại với Big 3 ở Chặng 2
 
 | Big 3 (Điều cần học) | Bằng chứng ủng hộ (Supporting Evidence) | Bằng chứng phản bác / bất ngờ (Contradicting Evidence) | Kết luận cho từng câu hỏi |
 | :--- | :--- | :--- | :--- |
-| **1.** Chỗ vướng nằm đâu | P01 chờ 2–3 hôm vì chưa có bill; P02 “chỉ chờ mã QR thôi là chuyển” | Cả 2 không nêu vướng ở thao tác chuyển | Nghiêng về khâu chờ số tiền / QR từ người trả hộ (2/2 PV) |
-| **2.** Kiểm tra để gửi đúng | | P02 không kiểm tra lại: “không cần, tin tưởng luôn”, vì khoản nhỏ và người quen | Chưa thấy ngại sai sót; P01 chưa được hỏi |
-| **3.** *(Câu hỏi “đáng sợ”)* Cách hiện tại đủ suôn sẻ? | | P01 và P02 đều chuyển qua QR do người trả hộ gửi, không phàn nàn về bước chuyển | Tín hiệu bất lợi cho solution (2/2 PV); chưa hỏi lần trước đó |
+| **1.** Chỗ vướng nằm đâu | P01 chờ 2–3 hôm vì chưa có bill; P02 “chỉ chờ mã QR thôi là chuyển”; P03 chờ ~2 tiếng có hóa đơn, thêm ~15 phút có số tài khoản | P03 có thêm bước thao tác (tìm người nhận, sang Zalo, nhập tay), nhưng chỉ tốn vài phút so với hàng giờ chờ | Phần lớn thời gian trôi qua trước khi mở app, ở khâu chờ người trả hộ (3/3 PV) |
+| **2.** Kiểm tra để gửi đúng | P03 xem lại tên người nhận và đối chiếu số tiền với tin nhắn nhóm | P02 không kiểm tra lại: “không cần, tin tưởng luôn”, vì khoản nhỏ và người quen | Trái chiều; có vẻ người ta kiểm tra khi nhập tay, còn khi quét QR thì không. P01 chưa được hỏi |
+| **3.** *(Câu hỏi “đáng sợ”)* Cách hiện tại đủ suôn sẻ? | P03 phải nhập tay khi người trả hộ chỉ gửi số tài khoản | P01, P02 chuyển qua QR không phàn nàn; P03 kể lần trà sữa có QR kèm số tiền là “không phải chờ hay hỏi gì thêm” | Khi có QR kèm số tiền thì cách hiện tại đã suôn sẻ (3/3). Tín hiệu bất lợi cho solution |
 
 ### Đối chiếu với Evidence Map từ Chặng 1
 
 | Tiêu chí kiểm chứng | Trạng thái sau phỏng vấn | Giải thích ngắn gọn dựa trên bằng chứng |
 | :--- | :--- | :--- |
-| **Situation có thật** | `[x] Xác nhận` / `[ ] Yếu` / `[ ] Bác bỏ` | Cả 2 người đều có lần trả lại tiền ăn trong vài ngày gần đây |
-| **Pain có ý nghĩa** | `[ ] Xác nhận` / `[x] Yếu` / `[ ] Bác bỏ` | P01 chậm do chờ bill; P02 không thấy khó khăn |
-| **Workaround tồn tại** | `[ ] Xác nhận` / `[x] Yếu` / `[ ] Bác bỏ` | P01 giục gửi bill; P02 chỉ xin QR (cách làm bình thường, không phải xoay xở) |
-| **Consequence tồn tại** | `[ ] Xác nhận` / `[x] Yếu` / `[ ] Bác bỏ` | P01 trả chậm 2–3 hôm (ước tính); P02 không nhớ hậu quả nào |
-| **Pattern có lặp** | `[ ] Xác nhận` / `[x] Yếu` / `[ ] Bác bỏ` | 2 PV cùng chuyển bằng QR không vướng và cùng chờ người trả hộ; cần thêm người |
+| **Situation có thật** | `[x] Xác nhận` / `[ ] Yếu` / `[ ] Bác bỏ` | Cả 3 người đều có lần trả lại tiền ăn trong vài ngày gần đây; P03 có 2 lần trong một tuần |
+| **Pain có ý nghĩa** | `[ ] Xác nhận` / `[x] Yếu` / `[ ] Bác bỏ` | Không ai nói khó chịu với thao tác chuyển. P03 có thêm bước nhập tay nhưng không phàn nàn |
+| **Workaround tồn tại** | `[ ] Xác nhận` / `[x] Yếu` / `[ ] Bác bỏ` | P01 giục gửi bill; P03 sang Zalo lấy số tài khoản rồi nhập tay; P02 chỉ xin QR (cách làm bình thường) |
+| **Consequence tồn tại** | `[ ] Xác nhận` / `[x] Yếu` / `[ ] Bác bỏ` | Chỉ có trả chậm (P01 2–3 hôm, P03 vài tiếng), do chờ người trả hộ; 0/3 kể sai sót |
+| **Pattern có lặp** | `[ ] Xác nhận` / `[x] Yếu` / `[ ] Bác bỏ` | Có lặp (3/3) nhưng là chờ người trả hộ, không phải chỗ vướng ở thao tác như giả thuyết A. P03 lặp lại ở cả 2 lần kể |
 
 ---
 
 ## 3. Quyết định (Decision)
 
 ### So sánh hai cách giải thích cạnh tranh từ Chặng 1
-- **Pain Hypothesis A (vướng ở thao tác/tốc độ):** `[ ] Được ủng hộ` / `[ ] Bị bác bỏ` / `[x] Cần điều chỉnh`
-- **Pain Hypothesis B (vướng ở trí nhớ thông tin / ngại rủi ro sai sót):** `[ ] Được ủng hộ` / `[ ] Bị bác bỏ` / `[x] Cần điều chỉnh`
+- **Pain Hypothesis A (vướng ở thao tác/tốc độ):** `[ ] Được ủng hộ` / `[ ] Bị bác bỏ` / `[x] Cần điều chỉnh`  
+  *Chỉ đúng một phần: thao tác thủ công xuất hiện khi người trả hộ không gửi QR kèm số tiền (P03), nhưng tốn vài phút, không phải nguyên nhân chính của việc trả chậm.*
+- **Pain Hypothesis B (vướng ở trí nhớ thông tin / ngại rủi ro sai sót):** `[ ] Được ủng hộ` / `[ ] Bị bác bỏ` / `[x] Cần điều chỉnh`  
+  *Thiếu thông tin là có thật (3/3), nhưng không do người chuyển quên; họ chờ người trả hộ gửi. Ngại sai chỉ thấy ở P03 khi nhập tay.*
 - **Insight mới phát hiện ngoài dự đoán ban đầu (nếu có):**  
-  > (Sơ bộ, 2 PV) Chỗ chậm phụ thuộc vào người trả hộ (gửi bill, báo số tiền, gửi QR), không phải trí nhớ hay thao tác của người chuyển. Với tiền ăn, user tin người quen và không kiểm tra lại trước khi chuyển (P02).
+  > (3 PV) Chỗ chậm phụ thuộc vào người trả hộ (gửi bill, chia tiền, gửi QR hoặc số tài khoản), không phải trí nhớ hay thao tác của người chuyển. Khi người trả hộ gửi QR kèm sẵn số tiền, việc chuyển gần như tức thì (P03 lần trà sữa, P01, P02). Khi chỉ có số tài khoản, người chuyển phải nhập tay và tự đối chiếu (P03).
 
 ### Quyết định hướng đi tiếp theo
 Chọn một trong ba hướng:
 - `[ ]` **Validate (Giữ nguyên giả thuyết):** Bằng chứng đủ mạnh và lặp lại; tiếp tục đi thiết kế giải pháp cho đúng pain này.
-- `[x]` **Pivot / Refine (Điều chỉnh giả thuyết):** Situation có thật nhưng pain thực sự nằm ở điểm khác (ghi rõ bên dưới). *Quyết định tạm thời, dựa trên 2 phỏng vấn: kiểm tra tiếp khâu người trả hộ gửi bill, chia tiền và gửi QR.*
+- `[x]` **Pivot / Refine (Điều chỉnh giả thuyết):** Situation có thật nhưng pain thực sự nằm ở điểm khác (ghi rõ bên dưới). *Dựa trên 3 phỏng vấn: chuyển trọng tâm sang khâu người trả hộ gửi bill, chia tiền và gửi thông tin chuyển (QR kèm số tiền). Nên phỏng vấn thêm actor người trả hộ.*
 - `[ ]` **Drop / Re-scope (Bác bỏ):** User không thấy pain đủ lớn hoặc đã hài lòng với cách làm hiện tại.
 
 ### Problem Statement đã cập nhật (sau phỏng vấn)
-> *(Tạm thời)* Khi **đi ăn/đi chơi nhóm và mỗi khoản có người trả trước**, **người được trả hộ** gặp khó khăn trong việc **trả lại sớm phần của mình** vì **phải chờ người trả hộ báo số tiền và gửi QR (có lúc bill gửi chậm)**, dẫn đến **trả chậm, có lần 2–3 hôm và phải giục**.
+> Khi **đi ăn/đi chơi nhóm và có một người trả trước**, **người được trả hộ** gặp khó khăn trong việc **trả lại sớm phần của mình** vì **phải chờ người trả hộ gửi bill, báo số tiền và gửi QR hoặc số tài khoản; nếu không có QR kèm số tiền thì phải tự tìm số tài khoản, nhập tay và đối chiếu**, dẫn đến **trả chậm từ vài tiếng đến 2–3 hôm và phải giục**.
 
 ### Gợi ý cho bước tạo giải pháp / Prototype (Ngày 19)
 - **Điều giải pháp bắt buộc phải đảm bảo (từ pain & lo ngại của user):**  
-  > *(Tạm thời)* Giúp có số tiền cần trả sớm, rõ cho từng người; giữ được cách chuyển bằng QR đang dùng.
+  > Giúp có số tiền cần trả sớm, rõ cho từng người, kèm thông tin chuyển đủ để chuyển ngay (như QR có sẵn số tiền); giữ được cách chuyển bằng QR đang dùng.
 - **Điều giải pháp cần tránh (nếu làm sẽ khiến user không tin/không dùng):**  
-  > *(Tạm thời)* Chỉ tối ưu bước nhập lệnh chuyển mà giả định user đã biết số tiền. Dựa vào màn xác nhận để chống sai: với khoản nhỏ, user có thể không đọc kỹ (P02 không kiểm tra lại trước khi chuyển).
+  > Chỉ tối ưu bước nhập lệnh chuyển mà giả định user đã biết số tiền. Dựa vào màn xác nhận để chống sai: với khoản nhỏ, user có thể không đọc kỹ (P02 không kiểm tra lại trước khi chuyển).
 - **Danh sách người phỏng vấn đồng ý quay lại test prototype ngày 19:**  
-  1. Chưa hỏi
+  1. Chưa hỏi cả 3 người (P01, P02, P03); cần hỏi và lưu liên hệ trước ngày 19
   2. 
   3. 
 
