@@ -94,6 +94,12 @@
 
 | STT | Hướng giải quyết có thể có | AI / Không sử dụng AI |
 | :--- | :--- | :--- |
+| 1 | **Ghi khoản chi ngay khi một người trả hộ.** Ngay sau khi thanh toán, người trả hộ hoặc một người đi cùng ghi ba thông tin: khoản gì, ai trả trước, tổng bao nhiêu. Tiền ăn và karaoke được ghi riêng. Phần mỗi người có thể tính sau, nhưng cả nhóm đã có số tiền để làm căn cứ. | Không sử dụng AI |
+| 2 | **Cho người trả hộ chuyển việc chia tiền cho bạn khác.** Người trả tiền ăn gửi ảnh hóa đơn hoặc tổng tiền vào nhóm, một người khác nhận tính và báo phần từng người. Phù hợp khi người trả hộ đang bận hoặc nhóm vốn có một người hay đứng ra chia tiền. | Không sử dụng AI |
+| 3 | **Chia đều trước, sửa riêng phần ngoại lệ.** Với khoản ăn chung, người chia chọn những ai có mặt và công cụ tính phần đều. Với khoản chỉ vài người tham gia (ví dụ có người về trước khi đi karaoke), người chia bỏ tên họ khỏi khoản đó rồi kiểm tra trước khi gửi. | Không sử dụng AI |
+| 4 | **Gộp các khoản và bù trừ trước khi chuyển.** Nếu bạn nợ Lan 100.000đ tiền ăn và Lan nợ bạn 60.000đ tiền karaoke, sau khi cả hai đồng ý, bạn chỉ cần chuyển Lan 40.000đ. Hữu ích khi nhiều người trong nhóm thay nhau trả hộ. | Không sử dụng AI |
+| 5 | **Ghim một bảng có trạng thái cho từng khoản.** Trong chat nhóm có một bảng ngắn: “Tiền ăn — đã chia”, “Karaoke — đang chờ tổng tiền”. Ai mở bảng cũng biết khoản nào đã có thể trả và khoản nào còn thiếu gì. | Không sử dụng AI |
+| 6 | **Biến tin nhắn rời rạc thành bảng chi phí nháp.** Người chia dán vài tin nhắn như “Lan trả tiền ăn 750k, 5 người” và “Minh trả karaoke 360k, 4 người”. AI đưa thông tin vào bảng nháp, đánh dấu chỗ còn thiếu (ví dụ *bốn người hát là ai*), rồi để người chia kiểm tra và chốt. | AI |
 
 # Chặng 2 — Conversation Guide
 
